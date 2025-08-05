@@ -1,0 +1,229 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: sans-serif;
+    font-size: 1.6rem;
+    font-weight: 500;
+    background-color: rgb(46, 22, 22);
+    position: relative;
+}
+
+
+
+.container{
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    height: 100%;
+    overflow: hidden;
+    padding: 4rem 0;
+}
+
+
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav__links--center{
+    display: flex;
+}
+
+.navbar__link{
+    font-size: 18px;
+    text-decoration: none;
+    color: #ffff;
+}
+
+
+.nav--logo{
+    width: 5rem;
+    height: 5rem;
+}
+
+
+
+
+/* a:link{
+    font-size: 1.8rem;
+    color: blue;
+}
+
+a:visited{
+    color: red;
+}
+
+a:hover{
+    color: green;
+}
+
+a:active{
+    color: black;
+}
+
+p[class~="dog"]{
+    font-size: 4rem;
+} */
+
+
+.wrapper{
+    width: 100%;
+    height: 600px;
+    padding: 30px 100px;
+    /* margin: 0 auto; */
+    background-color:#ffff;
+    overflow: hidden;
+
+    /* position: relative; */
+
+}
+
+img{
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.child--1,
+.child--2{
+    max-width: 50%;
+    overflow: hidden;
+    float: left;
+
+}
+
+.child--1{
+    padding: 100px 30px 60px 0;
+}
+
+
+
+.heading{
+    letter-spacing: 8px;
+    color: rgb(213, 41, 41);
+    margin-bottom: 16px;
+}
+
+
+.desc-info{
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.btn{
+    background-color: rgb(71, 71, 187);
+    color: aliceblue;
+    padding: 8px;
+}
+
+
+
+
+
+
+.clear{
+    clear: left;
+}
+
+/* .position__btn{
+    border: 1px solid black;
+    padding: 6rem;
+} */
+.flex__btn{
+    padding: 1.5rem 3rem;
+    font-size: 2.5rem;
+    color: white;
+    background-color: red;
+    position: fixed;
+    top: 4rem;
+    left: 7rem;
+
+}
+
+
+
+
+/* scroll */
+
+.carousel-container {
+  overflow-x: auto;       /* Enables horizontal scrolling */
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding: 20px 0;
+}
+
+.carousel {
+  display: flex;
+  gap: 16px;               /* Space between cards */
+  scroll-behavior: smooth;
+}
+
+.card {
+  flex: 0 0 auto;          /* Prevent shrinking and allow scrolling */
+  width: 200px;
+  height: 300px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  scroll-snap-align: start;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2em;
+}
+
+
+
+
+
+/* Flex box */
+
+.flexbox{
+    display: flex;
+    background-color: white;
+    border: 5px solid rgb(79, 97, 9);
+    padding: 6rem 0;
+
+    /* gap:4rem; */
+    /* justify-content: center; */
+    /* flex-direction: column-reverse; */
+    /* align-items: baseline; */
+    flex-wrap: wrap;
+    /* align-content: stretch; */
+}
+
+.box{
+    width: 40rem;
+    height:40rem;
+    font-size: 5rem;
+    color: #fff;
+}
+
+.box--1{
+   
+    /* align-self: stretch; */
+    background-color: red;
+    /* flex-basis: 100rem; */
+}
+
+.box--2{
+    background-color: rgb(251, 255, 0);
+    /* flex-shrink: 1; */
+}
+.box--3{
+    background-color: rgb(47, 0, 255);
+}
+.box--4{
+    flex: flex-grow,flex-shrink, flex-basis;
+    background-color: rgb(0, 255, 55);
+     order: -1;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Simple To-Do List</title>
+    </head>
+    <body>
+        <h1>My To-Do List</h1>
+
+        <!-- Input field and button to add a task -->
+        <input type="text" id="taskInput" placeholder="Add a new task..." />
+        <button onclick="addTask()">Add Task</button>
+
+        <!-- Area where tasks will appear -->
+        <ul id="taskList"></ul>
+
+        <script>
+            // 1. Function to add a task
+            function addTask() {
+                const taskInput = document.getElementById("taskInput"); // Get input field
+                const taskText = taskInput.value.trim(); // Get the text and remove extra spaces
+
+                if (taskText === "") {
+                    alert("Please enter a task!");
+                    return;
+                }
+
+                const taskList = document.getElementById("taskList"); // Get the list
+
+                // Create a new list item
+                const listItem = document.createElement("li");
+                listItem.textContent = taskText;
+
+                // Add a remove button for each task
+                const removeButton = document.createElement("button");
+                removeButton.textContent = "❌";
+                removeButton.style.marginLeft = "10px";
+                removeButton.onclick = function () {
+                    taskList.removeChild(listItem); // Remove the task when button is clicked
+                };
+
+                listItem.appendChild(removeButton); // Add button to the list item
+                taskList.appendChild(listItem); // Add list item to the list
+
+                taskInput.value = ""; // Clear the input field
+            }
+        </script>
+    </body>
+</html>

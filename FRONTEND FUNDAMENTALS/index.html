@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style type="text/css">
+        body{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 20px;
+            font-weight: 800;
+            background-color: rgb(164, 114, 38);
+            color: chartreuse;
+            /* padding: 20px; */
+        }
+
+        p{
+            padding: inherit;
+        }
+
+
+         *{
+           margin: 0;
+           padding: 0;
+           box-sizing: border-box;
+        }
+
+        span{
+            color: white;
+        }
+
+        img{
+            max-width: 30%;
+        }
+
+        div{
+            background-color: hsla(0, 0%, 0%, 0.063) !important;
+        }
+
+        #contain{
+            background-color: aquamarine;
+            font-size: 200px;
+        }
+
+        .container{
+            font-size: 10px;
+            width: 50%;
+            margin: 0 auto;
+            background-color: rgb(193, 85, 85);
+            overflow: hidden;
+            /* height: 100vh; */
+        }
+
+        #parent--container{
+            margin-top: 100px;
+        }
+
+        p{
+            font-size: 40px;
+        }
+
+        #light--color{
+            font-size: 50px;
+        }
+
+        h1 > span{
+            color: green;
+        }
+
+        li > a{
+            font-size: 30px;
+        }
+
+        li > p{
+            color: yellow;
+        }
+
+        div > span{
+            font-weight: 700;
+        }
+
+        div  span{
+            font-size: 20px;
+            color: rgb(255, 145, 0);
+        }
+
+        h1+p{
+            color: brown;
+            font-size: 20px;
+        }
+
+        h1~p{
+            font-size: 40px;
+        } 
+
+
+        p{
+            font-size: 10px;
+        }
+
+        .parent--container{
+            background-color: bisque;
+        }
+
+        .parent--container a{
+            color: green;
+            font-size: 20px;
+        } 
+
+        /* p{
+            padding: 10px 20px 30px 40px;
+            /* padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 10px;
+            padding-right: 10px; */
+
+            /* margin: 10px 20px 30px 40px; */
+            /* margin-top: 10px;
+            margin-bottom: 10px;
+            margin-left: 10px;
+            margin-right: 10px; */
+            
+            /* width: 80px;
+            border-width: 2px;
+            border-color: black;
+            border-style:groove; */
+            /* border: none; */
+            /* border: 1px solid black; */
+        /* } */ 
+    </style>
+</head>
+<body>
+
+
+    <div class="container" id="contain">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempore soluta doloribus harum eius esse, accusantium cupiditate quidem asperiores at est? Reprehenderit dolor
+            <a href="#">home</a>
+        </p>
+        <h1>
+            <span id="light--color">Separate</span>
+            work
+            <span class="light--small">from</span>
+            Life
+        </h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempore soluta doloribus harum eius esse, accusantium cupiditate quidem asperiores at est? Reprehenderit dolor</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempore soluta doloribus harum eius esse, accusantium cupiditate quidem asperiores at est? Reprehenderit dolor</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempore soluta doloribus harum eius esse, accusantium cupiditate quidem asperiores at est? Reprehenderit dolor</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempore soluta doloribus harum eius esse, accusantium cupiditate quidem asperiores at est? Reprehenderit dolor</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempore soluta doloribus harum eius esse, accusantium cupiditate quidem asperiores at est? Reprehenderit dolor</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempore soluta doloribus harum eius esse, accusantium cupiditate quidem asperiores at est? Reprehenderit dolor</p>
+        <span>hello world</span>
+        <span>hello world</span>
+        <span>hello world</span>
+        <span>hello world</span>
+        <span>hello world</span>
+    
+        <small>with</small>
+
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempore soluta doloribus harum eius esse, accusantium cupiditate quidem asperiores at est? Reprehenderit dolor</p>
+       
+        <img class="logo" src="../Example art/image/btc logo.jpg" alt=""/>
+    
+        <form action="">
+            <input type="email" name="email" id="email" placeholder="Email" required/>
+            <input type="password" name="email" id="password" placeholder="password" required />
+            <input type="submit" name="submit" id="email" value="Login"/>
+        </form>
+
+
+        <ul>
+            <li><a href="#">Click me one</a>
+              <span>Welcom</span>
+              <span>Welcom</span>
+              <span>Welcom</span>
+              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Accusamus minima recusandae, error enim magni iure dolores cum dolorum quos nisi nobis hic et voluptatibus incidunt fuga, blanditiis nulla reprehenderit fugiat.</p>
+            </li>
+            <li><a href="#">Click me two</a></li>
+            <li><a href="#">Click me three</a></li>
+            <li><a href="#">Click me four</a></li>
+            <li><a href="#">Click me five</a></li>
+            <li><a href="#">Click me six</a></li>
+        </ul>
+
+
+
+        <!-- Descendant selector -->
+
+        <div class="parent--container">
+            <a href="#">Home page</a>
+            <span>Hello world</span>
+            <img src="" alt=""/>
+            <a href="#">Click to view more image</a>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt aperiam ullam eos natus eius labore nisi voluptatibus, dolore atque tempore earum, culpa officiis explicabo doloribus porro perspiciatis totam. Expedita, consequuntur!</p>
+            <span>Thank you for being part!</span>
+            <a href="#">Sunscribe for more</a>
+            
+        </div>
+
+     </div>
+
+
+
+
+
+     <div class="page">
+        <h1>Potatoes</h1>
+        <p>There are dozens of different potato
+        varieties.</p>
+        <p>They
+        are usually described as early, second
+        early and maincrop potatoes.</p>
+    </div> --> 
+
+
+
+    <p>Hello World!</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!-- <h1>My Date checker</h1>
+
+ <button
+ onclick="document.getElementById('demo').innerHTML = Date()"
+ >Click to Check Current Todays date</button>
+
+ <p id="demo"></p>
+
+ <img src="./photo_2025-03-16_23-15-58.jpg" alt=""/> -->
+
+ 
+
+ <!-- <script src="../FRONTEND FUNDAMENTALS/main.js"></script> -->
+
+
+
+ 
+</body>
+</html>

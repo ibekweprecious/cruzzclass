@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  background-color: #0d35d1;
+  color: #fff;
+  height: 100vh;
+  padding: 20px;
+  border-radius: 40px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.phone-illustration {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.phone-illustration img {
+  width: 70%;
+  max-width: 300px;
+}
+
+.text-content {
+  text-align: left;
+  margin-left: 10px;
+}
+
+.text-content h1 {
+  font-size: 2.2rem;
+  line-height: 1.3;
+}
+
+.text-content p {
+  font-size: 1rem;
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding: 0 10px;
+}
+
+.skip {
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.next-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  background-color: white;
+  color: #0d35d1;
+  border: none;
+  /* padding: 16px; */
+  border-radius: 1rem;
+  font-size: 2rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  /* transform: rotate(10de); */
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  height: 6px;
+  width: 6px;
+  background-color: #ccc;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot.active {
+  width: 20px;
+  border-radius: 10px;
+  background-color: white;
+}
+
+/* Optional gears */
+.gear {
+  position: absolute;
+  width: 30px;
+}
+
+.gear1 {
+  top: 30%;
+  left: 0;
+}
+
+.gear2 {
+  top: 70%;
+  right: 0;
+}

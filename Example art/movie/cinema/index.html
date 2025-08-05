@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>HTML TAGS</title> 
+
+        <style>
+            details {
+                max-width: 500px;
+                border: 2px solid blanchedalmond;
+
+            }
+            summary{
+                background-color: blanchedalmond;
+                padding: 10px;
+                color: black;
+            }
+
+            .content{
+                font-weight: 17px;
+                padding: 10px;
+                transition: all 5s ease-in-out;
+
+            }
+        </style>
+    </head>
+    <body>
+        <!--<detail tag -->
+        <details>
+            <summary>Whats the secret to fast coding</summary>
+            <p class="content">you need a coding practice of Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus laboriosam quos voluptatum reiciendis debitis suscipit in quis, sapiente aliquid deleniti!</p>
+        </details>
+
+
+        <!-- dialog -->
+
+        <dialog id="popup">
+            <h1>Hello world!</h1>
+            <p>Welcome to Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit, quaerat? Aspernatur sunt deleniti a nam ut cupiditate dolor ipsa blanditiis provident deserunt quasi, totam, debitis, magni laboriosam ratione ullam. Libero?</p>
+
+            <button id="removepopup">Close</button>
+
+            <!-- <div class="btn">
+
+            </div> -->
+
+
+        </dialog>
+
+        <button id="show">Show</button>
+
+        <script>
+           const showBtn = document.getElementById("show");
+           const removeBtn = document.getElementById("removepopup");
+
+           
+            showBtn.addEventListener("click",function handleClick(){
+            document.getElementById("popup").showModal();
+
+
+            removeBtn.addEventListener("click",function (){
+                    showBtn.removeEventListener("click",handleClick());
+            });
+           });
+               
+            
+            
+        </script>
+
+    </body>
+</html>
